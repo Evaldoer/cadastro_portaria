@@ -1,0 +1,34 @@
+[
+  {
+    "id": "usr_admin_01",
+    "name": "Administrador Geral",
+    "username": "admin",
+    "password": "$2a$10$W/p.ktmKBVeMdgQ5HzhVze9ZiQSNPXVonZPWbqPJzKLBRLE9KSOAO",
+    "role": "ADMIN",
+    "createdAt": "2026-05-26T05:25:11.994Z"
+  },
+  {
+    "id": "usr_porteiro_01",
+    "name": "Porteiro Noturno - Roberto",
+    "username": "roberto",
+    "password": "$2a$10$W/p.ktmKBVeMdgQ5HzhVzew03Sd/GessdbUCWHco9nTrN51/kYb0K",
+    "role": "PORTEIRO",
+    "createdAt": "2026-05-26T05:25:11.994Z"
+  },
+  {
+    "id": "usr_porteiro_02",
+    "name": "Porteiro Diurno - Cláudio",
+    "username": "claudio",
+    "password": "$2a$10$W/p.ktmKBVeMdgQ5HzhVzew03Sd/GessdbUCWHco9nTrN51/kYb0K",
+    "role": "PORTEIRO",
+    "createdAt": "2026-05-26T05:25:11.994Z"
+  },
+  {
+    "id": "usr_sindico_01",
+    "name": "Síndica Sandra Regina",
+    "username": "sandra",
+    "password": "$2a$10$W/p.ktmKBVeMdgQ5HzhVzeWdSq3PQtE6Z6nzkNvPFqSUhPp3AbLmO",
+    "role": "SINDICO",
+    "createdAt": "2026-05-26T05:25:11.994Z"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "cadastro_portaria_san_marino",
+  "version": "1.0.0",
+  "description": "Sistema profissional de controle de acesso e gestão de portaria para condomínios residenciais",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node src/scratch/test-api.js"
+  },
+  "keywords": [
+    "portaria",
+    "condominio",
+    "seguranca",
+    "controle-acesso"
+  ],
+  "author": "San Marino Residencial",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

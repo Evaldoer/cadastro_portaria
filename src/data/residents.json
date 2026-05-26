@@ -1,0 +1,92 @@
+[
+  {
+    "id": "res_01",
+    "name": "Carlos Henrique Silva",
+    "block": "A",
+    "apartment": "101",
+    "phone": "(11) 98765-4321",
+    "email": "carlos.henrique@email.com",
+    "vehicles": [
+      {
+        "plate": "ABC-1234",
+        "model": "Honda Civic",
+        "color": "Cinza"
+      }
+    ],
+    "createdAt": "2026-05-26T05:25:11.996Z"
+  },
+  {
+    "id": "res_02",
+    "name": "Mariana Costa Souza",
+    "block": "A",
+    "apartment": "404",
+    "phone": "(11) 99888-7766",
+    "email": "mariana.costa@email.com",
+    "vehicles": [],
+    "createdAt": "2026-05-26T05:25:11.996Z"
+  },
+  {
+    "id": "res_03",
+    "name": "Fernando Alonso Ramos",
+    "block": "B",
+    "apartment": "12",
+    "phone": "(11) 97766-5544",
+    "email": "fernando.alonso@email.com",
+    "vehicles": [
+      {
+        "plate": "XYZ-9876",
+        "model": "Toyota Corolla",
+        "color": "Preto"
+      }
+    ],
+    "createdAt": "2026-05-26T05:25:11.996Z"
+  },
+  {
+    "id": "res_04",
+    "name": "Patricia Nogueira Melo",
+    "block": "B",
+    "apartment": "102",
+    "phone": "(11) 96543-2109",
+    "email": "patricia.melo@email.com",
+    "vehicles": [
+      {
+        "plate": "EFG-5678",
+        "model": "Jeep Compass",
+        "color": "Branco"
+      }
+    ],
+    "createdAt": "2026-05-26T05:25:11.996Z"
+  },
+  {
+    "id": "res_05",
+    "name": "Roberto Carlos Braga",
+    "block": "C",
+    "apartment": "302",
+    "phone": "(11) 95432-1098",
+    "email": "roberto.braga@email.com",
+    "vehicles": [
+      {
+        "plate": "RC-1941",
+        "model": "Chevrolet Cruze",
+        "color": "Azul"
+      }
+    ],
+    "createdAt": "2026-05-26T05:25:11.996Z"
+  },
+  {
+    "id": "res_6q9bvcrvt",
+    "name": "Reginaldo Rossi Faria",
+    "block": "B",
+    "apartment": "404",
+    "phone": "(11) 91234-5678",
+    "email": "reginaldo.rossi@email.com",
+    "vehicles": [
+      {
+        "plate": "RGS-2026",
+        "model": "Chevrolet Blazer",
+        "color": "Verde"
+      }
+    ],
+    "createdAt": "2026-05-26T05:25:12.769Z"
+  }
+]

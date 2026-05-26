@@ -1,0 +1,58 @@
+[
+  {
+    "id": "vis_01",
+    "name": "Ricardo Oliveira Ramos",
+    "document": "321.654.987-00",
+    "phone": "(11) 91111-2222",
+    "type": "PRESTADOR",
+    "company": "Net Banda Larga",
+    "targetBlock": "A",
+    "targetApartment": "101",
+    "entryTime": "2026-05-26T03:25:11.999Z",
+    "exitTime": null,
+    "authorizedBy": "Carlos Henrique Silva",
+    "operatorName": "Porteiro Diurno - Cláudio"
+  },
+  {
+    "id": "vis_02",
+    "name": "Juliana Pires Martins",
+    "document": "123.456.789-11",
+    "phone": "(11) 93333-4444",
+    "type": "VISITANTE",
+    "company": "",
+    "targetBlock": "B",
+    "targetApartment": "102",
+    "entryTime": "2026-05-26T04:25:11.999Z",
+    "exitTime": null,
+    "authorizedBy": "Patricia Nogueira Melo",
+    "operatorName": "Porteiro Diurno - Cláudio"
+  },
+  {
+    "id": "vis_03",
+    "name": "Antônio Alves (Eletricista)",
+    "document": "456.789.123-22",
+    "phone": "(11) 95555-6666",
+    "type": "PRESTADOR",
+    "company": "Volts Elétrica",
+    "targetBlock": "C",
+    "targetApartment": "302",
+    "entryTime": "2026-05-26T02:25:11.999Z",
+    "exitTime": "2026-05-26T04:25:11.999Z",
+    "authorizedBy": "Roberto Carlos Braga",
+    "operatorName": "Porteiro Diurno - Cláudio"
+  },
+  {
+    "id": "vis_conld1m4n",
+    "name": "Marcos Vinícius Cordeiro",
+    "document": "444.555.666-77",
+    "phone": "(11) 94444-5555",
+    "type": "VISITANTE",
+    "company": "",
+    "targetBlock": "B",
+    "targetApartment": "404",
+    "entryTime": "2026-05-26T05:25:12.778Z",
+    "exitTime": "2026-05-26T05:25:12.781Z",
+    "authorizedBy": "Reginaldo Rossi Faria",
+    "operatorName": "Porteiro Noturno - Roberto"
+  }
+]

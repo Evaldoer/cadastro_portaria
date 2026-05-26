@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pkg_01",
+    "recipientName": "Carlos Henrique Silva",
+    "block": "A",
+    "apartment": "101",
+    "category": "ELETRO",
+    "trackingCode": "BR987654321BR",
+    "receivedAt": "2026-05-25T05:25:11.999Z",
+    "status": "PENDENTE",
+    "photoPath": "",
+    "deliveredAt": null,
+    "deliveredTo": null,
+    "operatorName": "Porteiro Diurno - Cláudio"
+  },
+  {
+    "id": "pkg_02",
+    "recipientName": "Mariana Costa Souza",
+    "block": "A",
+    "apartment": "404",
+    "category": "PACOTE",
+    "trackingCode": "AMZ-554433-BR",
+    "receivedAt": "2026-05-26T05:25:11.999Z",
+    "status": "PENDENTE",
+    "photoPath": "",
+    "deliveredAt": null,
+    "deliveredTo": null,
+    "operatorName": "Porteiro Diurno - Cláudio"
+  },
+  {
+    "id": "pkg_03",
+    "recipientName": "Fernando Alonso Ramos",
+    "block": "B",
+    "apartment": "12",
+    "category": "CORRESPONDENCIA",
+    "trackingCode": "CORREIOS-C1",
+    "receivedAt": "2026-05-24T05:25:11.999Z",
+    "status": "ENTREGUE",
+    "photoPath": "",
+    "deliveredAt": "2026-05-25T05:25:11.999Z",
+    "deliveredTo": "Fernando Alonso Ramos (Próprio)",
+    "operatorName": "Porteiro Noturno - Roberto"
+  },
+  {
+    "id": "pkg_gvmosuf7r",
+    "recipientName": "Reginaldo Rossi Faria",
+    "block": "B",
+    "apartment": "404",
+    "category": "PACOTE",
+    "trackingCode": "AMZ-TEST-9988",
+    "receivedAt": "2026-05-26T05:25:12.785Z",
+    "status": "ENTREGUE",
+    "photoPath": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP...",
+    "deliveredAt": "2026-05-26T05:25:12.788Z",
+    "deliveredTo": "Cônjuge do Reginaldo (Valéria)",
+    "operatorName": "Porteiro Noturno - Roberto"
+  },
+  {
+    "id": "pkg_4jh051h1p",
+    "recipientName": "Henrique Cardoso",
+    "block": "B",
+    "apartment": "109",
+    "category": "CORRESPONDENCIA",
+    "trackingCode": "BR06987412BR",
+    "receivedAt": "2026-05-26T06:20:37.256Z",
+    "status": "PENDENTE",
+    "photoPath": "",
+    "deliveredAt": null,
+    "deliveredTo": null,
+    "operatorName": "Porteiro Noturno - Roberto"
+  }
+]
